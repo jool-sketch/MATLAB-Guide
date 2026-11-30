@@ -1,6 +1,6 @@
 # MATLAB-Guide
 A Full notes for MATLAB
-# Operators and Special Characters
+# 1.Operators and Special Characters
 
 | Symbol / Command | Meaning |
 |---|---|
@@ -31,9 +31,9 @@ A Full notes for MATLAB
 | `|` | Or |
 | `||` | Short-circuit Or |
 
-# MATLAB Cheat Sheet
 
-## 1. Inputs and Outputs
+
+## 2. Inputs and Outputs
 
 | Command | Meaning |
 |---|---|
@@ -47,7 +47,7 @@ A Full notes for MATLAB
 
 ---
 
-## 2. Variables & Datatypes
+## 3. Variables & Datatypes
 
 | Command | Meaning |
 |---|---|
@@ -60,7 +60,7 @@ A Full notes for MATLAB
 
 ---
 
-## 3. Operators and Special Characters
+## 4. Operators and Special Characters
 
 | Symbol / Command | Meaning |
 |---|---|
@@ -93,7 +93,7 @@ A Full notes for MATLAB
 
 ---
 
-## 4. Matrices and Mathematics
+## 5. Matrices and Mathematics
 
 | Command | Meaning |
 |---|---|
@@ -127,7 +127,7 @@ A Full notes for MATLAB
 
 ---
 
-## 5. Loops and Statements
+## 6. Loops and Statements
 
 | Syntax / Command | Meaning |
 |---|---|
@@ -140,7 +140,7 @@ A Full notes for MATLAB
 
 ---
 
-## 6. Command Line & Setup
+## 7. Command Line & Setup
 
 | Command | Meaning |
 |---|---|
@@ -157,7 +157,7 @@ A Full notes for MATLAB
 
 ---
 
-## 7. Plotting Commands
+## 8. Plotting Commands
 
 | Command | Meaning |
 |---|---|
@@ -190,7 +190,7 @@ A Full notes for MATLAB
 
 ---
 
-## 8. Plotting Colours
+## 9. Plotting Colours
 
 | Code | Colour |
 |---|---|
@@ -205,7 +205,7 @@ A Full notes for MATLAB
 
 ---
 
-## 9. Plotting Line Styles
+## 10. Plotting Line Styles
 
 | Symbol | Line Style |
 |---|---|
@@ -216,7 +216,7 @@ A Full notes for MATLAB
 
 ---
 
-## 10. Plotting Shapes / Markers
+## 11. Plotting Shapes / Markers
 
 | Symbol | Shape |
 |---|---|
@@ -236,7 +236,7 @@ A Full notes for MATLAB
 
 ---
 
-## 11. Sample Function (.m File)
+## 12. Sample Function (.m File)
 
 **File name:** `calcRMSE.m`
 
@@ -256,7 +256,7 @@ end
 
 ---
 
-## 12. Sample Anonymous Function
+## 13. Sample Anonymous Function
 
 ```matlab
 calcVolSphere = @(r) 4/3*pi*r^3
